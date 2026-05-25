@@ -1,0 +1,87 @@
+.navbar {
+    -fx-background-color: #166534;
+    -fx-min-height: 64px;
+    -fx-pref-height: 64px;
+}
+
+.nav-title {
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+}
+
+
+.form-card {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 15, 0, 0, 5);
+
+    -fx-pref-height: 420;
+    -fx-max-height: 420;
+}
+
+.form-header {
+    -fx-background-color: #166534;
+    -fx-background-radius: 15 15 0 0;
+    -fx-padding: 15;
+}
+
+.form-header-text {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.form-title {
+    -fx-background-color: #66cc00;
+    -fx-text-fill: #287023;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-padding: 10;
+}
+
+.register-btn {
+    -fx-background-color: #166534 ;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25;
+    -fx-padding: 8;
+}
+
+.register-btn:hover {
+    -fx-background-color: #039137;
+}
+
+.message-text {
+    -fx-fill: #d32f2f;
+    -fx-text-overrun: clip;
+}
+
+.modern-field {
+    -fx-pref-height: 46px;
+    -fx-background-color: white;
+    -fx-border-color: #d8e1ea;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-size: 14px;
+}
+
+.password-field-inside {
+    -fx-padding: 0 46 0 12;
+}
+
+.eye-inline-btn {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #dbeafe;
+    -fx-border-width: 1;
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+    -fx-padding: 5;
+    -fx-cursor: hand;
+}
+
+.eye-inline-btn:hover {
+    -fx-background-color: #ecfdf5;
+    -fx-border-color: #22c55e;
+}

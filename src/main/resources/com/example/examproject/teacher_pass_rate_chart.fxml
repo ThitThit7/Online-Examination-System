@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.chart.AreaChart?>
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.teacher.teacherPassRateChartController"
+            stylesheets="@teacher_pass_rate_chart.css">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="nav-bar">
+            <padding>
+                <Insets top="16" right="24" bottom="16" left="24"/>
+            </padding>
+
+            <Label fx:id="lblAvatar" styleClass="nav-avatar" text="T" />
+            <Label fx:id="lblUser" styleClass="nav-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="🎨 Dashboard" styleClass="nav-btn" onAction="#onDashboard"/>
+            <Button text="📈 PassRateChart" styleClass="nav-btn-active" disable="true"/>
+            <Button text="🚪 Logout" styleClass="nav-btn" onAction="#onLogout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="22" styleClass="page-box">
+            <padding>
+                <Insets top="28" right="30" bottom="30" left="30"/>
+            </padding>
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+            <Label text="Pass Rate Line Chart" styleClass="page-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="⬅ Back"
+                     onAction="#goBack"
+                     styleClass="back-btn"/>
+            </HBox>
+
+
+            <VBox spacing="12" styleClass="content-card">
+                <Label text="Exam-by-Exam Pass Rate" styleClass="section-title"/>
+
+                <AreaChart fx:id="lineChart"
+                           animated="false"
+                           createSymbols="true"
+                           legendVisible="false"
+                           prefHeight="520"
+                           styleClass="pass-line-chart">
+                    <xAxis>
+                        <CategoryAxis fx:id="xAxis" label="Exam"/>
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis fx:id="yAxis"
+                                    label="Pass Rate (%)"
+                                    lowerBound="0"
+                                    upperBound="100"
+                                    tickUnit="10"
+                                    autoRanging="false"/>
+                    </yAxis>
+                </AreaChart>
+            </VBox>
+
+            <Label fx:id="lblMessage" text="" styleClass="message-label"/>
+        </VBox>
+    </center>
+
+</BorderPane>

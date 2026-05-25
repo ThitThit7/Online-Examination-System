@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane stylesheets="@add_question.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.teacher.addQuestionController">
+
+    <top>
+        <fx:include source="teacher_nav.fxml"/>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" styleClass="scrollPane">
+            <content>
+                <VBox alignment="TOP_CENTER" spacing="18" styleClass="page-wrap">
+                    <padding>
+                        <Insets top="26" right="28" bottom="26" left="28"/>
+                    </padding>
+
+                    <Label text="Add Question" styleClass="page-title"/>
+                    <Label fx:id="lblExamName" styleClass="exam-subtitle"/>
+
+                    <VBox maxWidth="980" spacing="18" styleClass="main-card">
+
+                        <VBox spacing="10" styleClass="section-card">
+                            <Label text="Question" styleClass="section-title"/>
+                            <TextArea fx:id="txtQuestion"
+                                      prefRowCount="4"
+                                      wrapText="true"
+                                      styleClass="question-area"
+                                      promptText="Enter question"/>
+
+                            <Label text="Question Image (Optional)" styleClass="field-label"/>
+
+                            <HBox spacing="10" alignment="CENTER_LEFT">
+                                <Button text="Choose Image"
+                                        onAction="#chooseQuestionImage"
+                                        styleClass="secondary-btn"/>
+                                <Button text="Remove"
+                                        onAction="#removeQuestionImage"
+                                        styleClass="danger-lite-btn"/>
+                            </HBox>
+
+                            <VBox fx:id="questionImageBox" spacing="8" managed="false" visible="false" styleClass="image-preview-card">
+                                <ImageView fx:id="imgQuestionPreview"
+                                           fitWidth="220"
+                                           fitHeight="150"
+                                           preserveRatio="true"
+                                           smooth="true"/>
+                            </VBox>
+                        </VBox>
+
+                        <!-- Options -->
+                        <VBox spacing="14" styleClass="section-card">
+                            <Label text="Answer Options" styleClass="section-title"/>
+
+                            <FlowPane hgap="16" vgap="16" prefWrapLength="900">
+
+                                <!-- Option A -->
+                                <VBox spacing="10" prefWidth="430" styleClass="option-card">
+                                    <Label text="Option A" styleClass="option-title"/>
+                                    <TextField fx:id="txtOptionA" promptText="Enter option A"/>
+
+                                    <HBox spacing="8" alignment="CENTER_LEFT">
+                                        <Button text="Choose A Image"
+                                                onAction="#chooseOptionAImage"
+                                                styleClass="secondary-btn"/>
+                                        <Button text="Remove"
+                                                onAction="#removeOptionAImage"
+                                                styleClass="danger-lite-btn"/>
+                                    </HBox>
+
+
+                                    <VBox fx:id="optionAImageBox" spacing="8" managed="false" visible="false" styleClass="image-preview-card">
+                                        <ImageView fx:id="imgOptionAPreview"
+                                                   fitWidth="180"
+                                                   fitHeight="120"
+                                                   preserveRatio="true"
+                                                   smooth="true"/>
+                                    </VBox>
+                                </VBox>
+
+                                <!-- Option B -->
+                                <VBox spacing="10" prefWidth="430" styleClass="option-card">
+                                    <Label text="Option B" styleClass="option-title"/>
+                                    <TextField fx:id="txtOptionB" promptText="Enter option B"/>
+
+                                    <HBox spacing="8" alignment="CENTER_LEFT">
+                                        <Button text="Choose B Image"
+                                                onAction="#chooseOptionBImage"
+                                                styleClass="secondary-btn"/>
+                                        <Button text="Remove"
+                                                onAction="#removeOptionBImage"
+                                                styleClass="danger-lite-btn"/>
+                                    </HBox>
+
+                                    <VBox fx:id="optionBImageBox" spacing="8" managed="false" visible="false" styleClass="image-preview-card">
+                                        <ImageView fx:id="imgOptionBPreview"
+                                                   fitWidth="180"
+                                                   fitHeight="120"
+                                                   preserveRatio="true"
+                                                   smooth="true"/>
+                                    </VBox>
+                                </VBox>
+
+                                <!-- Option C -->
+                                <VBox spacing="10" prefWidth="430" styleClass="option-card">
+                                    <Label text="Option C" styleClass="option-title"/>
+                                    <TextField fx:id="txtOptionC" promptText="Enter option C"/>
+
+                                    <HBox spacing="8" alignment="CENTER_LEFT">
+                                        <Button text="Choose C Image"
+                                                onAction="#chooseOptionCImage"
+                                                styleClass="secondary-btn"/>
+                                        <Button text="Remove"
+                                                onAction="#removeOptionCImage"
+                                                styleClass="danger-lite-btn"/>
+                                    </HBox>
+
+                                    <VBox fx:id="optionCImageBox" spacing="8" managed="false" visible="false" styleClass="image-preview-card">
+                                        <ImageView fx:id="imgOptionCPreview" fitWidth="180"
+                                                   fitHeight="120"
+                                                   preserveRatio="true"
+                                                   smooth="true"/>
+                                    </VBox>
+                                </VBox>
+
+                                <!-- Option D -->
+                                <VBox spacing="10" prefWidth="430" styleClass="option-card">
+                                    <Label text="Option D" styleClass="option-title"/>
+                                    <TextField fx:id="txtOptionD" promptText="Enter option D"/>
+
+                                    <HBox spacing="8" alignment="CENTER_LEFT">
+                                        <Button text="Choose D Image"
+                                                onAction="#chooseOptionDImage"
+                                                styleClass="secondary-btn"/>
+                                        <Button text="Remove"
+                                                onAction="#removeOptionDImage"
+                                                styleClass="danger-lite-btn"/>
+                                    </HBox>
+
+
+                                    <VBox fx:id="optionDImageBox" spacing="8" managed="false" visible="false" styleClass="image-preview-card">
+                                        <ImageView fx:id="imgOptionDPreview"
+                                                   fitWidth="180"
+                                                   fitHeight="120"
+                                                   preserveRatio="true"
+                                                   smooth="true"/>
+                                    </VBox>
+                                </VBox>
+
+                            </FlowPane>
+                        </VBox>
+
+                        <!-- Correct option -->
+                        <VBox spacing="10" styleClass="section-card">
+                            <Label text="Correct Option" styleClass="section-title"/>
+                            <ComboBox fx:id="cmbCorrect" promptText="Choose..." prefWidth="180"/>
+                        </VBox>
+
+                        <!-- Actions -->
+                        <HBox spacing="12" alignment="CENTER_LEFT">
+
+
+                            <Button text="⬅ Back"
+                                    onAction="#goBack"
+                                    styleClass="secondary-btn"/>
+
+                            <Region HBox.hgrow="ALWAYS"/>
+
+                            <Label fx:id="lblMessage" styleClass="msg"/>
+                            <Button text="Save Question"
+                                    onAction="#handleSave"
+                                    styleClass="primary-btn"/>
+
+
+                        </HBox>
+
+                    </VBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

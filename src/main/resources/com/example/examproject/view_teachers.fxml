@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600.0" prefWidth="1000.0" stylesheets="@viewTeachers.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.examproject.admin.viewTeachersController">
+
+    <top>
+        <fx:include source="admin_nav.fxml"/>
+    </top>
+
+    <center>
+        <VBox spacing="18" styleClass="page">
+            <padding><Insets bottom="30" left="30" right="30" top="22" /></padding>
+
+            <HBox alignment="CENTER_LEFT" styleClass="titleCard">
+                <padding><Insets bottom="14" left="18" right="18" top="14" /></padding>
+                <Label styleClass="titleText" text="👨‍🏫  View Teachers" />
+            </HBox>
+
+            <VBox spacing="12" styleClass="tableCard">
+                <padding><Insets bottom="16" left="16" right="16" top="16" /></padding>
+
+                <TableView fx:id="teacherTable" prefHeight="360.0">
+                    <columns>
+                        <TableColumn fx:id="colNo" prefWidth="45" text="id" />
+                        <TableColumn fx:id="colName" prefWidth="160" text="Name" />
+                        <TableColumn fx:id="colEmail" prefWidth="240" text="Email" />
+                        <TableColumn fx:id="colDepartment" prefWidth="160" text="Course" />
+                        <TableColumn fx:id="colSubject" prefWidth="160" text="Subject" />
+                        <TableColumn fx:id="colRegisterDate" text="Registered Date" prefWidth="160"/>
+                        <TableColumn fx:id="colStatus" prefWidth="120" text="Status" />
+                        <TableColumn fx:id="colActions" prefWidth="150" text="Actions" />
+                    </columns>
+                </TableView>
+
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

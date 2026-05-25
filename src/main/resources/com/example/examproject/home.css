@@ -1,0 +1,127 @@
+.root{
+    -fx-background-color: linear-gradient(to bottom right, #f3fff6, #f8fffb, #eefbf3);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.nav{
+    -fx-background-color: #16a34a;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 18, 0.20, 0, 4);
+}
+
+.home-nav-title{
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.home-nav-btn{
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+}
+.home-nav-btn:hover{
+    -fx-underline: true;
+}
+
+.hero-title{
+    -fx-text-fill: #287023;
+    -fx-font-size: 40px;
+    -fx-font-weight: 800;
+}
+.hero-desc{
+    -fx-text-fill: #666666;
+    -fx-font-size: 14px;
+}
+
+/* button */
+.pill{
+    -fx-background-color: #16a34a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 22 10 22;
+    -fx-background-radius: 25;
+    -fx-cursor: hand;
+}
+.pill:hover{
+    -fx-background-color: #22c55e;
+    -fx-opacity: 0.9;
+}
+
+
+.image-placeholder{
+    -fx-background-color: white;
+    -fx-border-color: #e6e6e6;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+}
+
+.feature-title {
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2e7d32;   /* Green */
+    -fx-padding: 20 0 0 0;
+}
+
+.feature-row {
+    -fx-padding: 40 0 0 0;
+}
+
+.feature-card {
+    -fx-background-color: white;
+    -fx-pref-width: 300;
+    -fx-pref-height: 200;
+    -fx-padding: 30;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 25, 0.3, 0, 8);
+}
+
+.feature-card:hover {
+    -fx-translate-y: -5;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 30, 0.4, 0, 12);
+}
+
+.feature-icon {
+    -fx-font-size: 42px;
+}
+
+.feature-card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+
+}
+
+.feature-card-desc {
+    -fx-font-size: 13px;
+    -fx-text-fill: #666;
+    -fx-text-alignment: center;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical,
+.scroll-pane .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+}
+
+.scroll-pane .increment-button,
+.scroll-pane .decrement-button {
+    -fx-padding: 0;
+    -fx-opacity: 0;
+}
+
+.scroll-pane .increment-arrow,
+.scroll-pane .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}

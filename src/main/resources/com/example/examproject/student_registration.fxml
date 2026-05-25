@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.FlowPane?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.text.Text?>
+<BorderPane stylesheets="@registration.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.examproject.student.studentRegistrationController">
+
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20" styleClass="navbar">
+            <padding>
+                <Insets bottom="10" left="20" right="20" top="10" />
+            </padding>
+
+            <Label styleClass="nav-title" text="🎓 Online Examination System" />
+
+            <Region HBox.hgrow="ALWAYS" />
+
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane alignment="CENTER">
+
+            <VBox maxWidth="400" spacing="15" styleClass="form-card">
+                <padding>
+                    <Insets bottom="20" left="30" right="30" top="20" />
+                </padding>
+
+                <HBox alignment="CENTER" styleClass="form-header">
+                    <Label styleClass="form-header-text" text="👥 Student Registration" />
+                </HBox>
+
+                <VBox spacing="5">
+                    <Label text="Full Name" />
+                    <TextField fx:id="txtName" promptText="Enter full name" />
+                </VBox>
+
+                <VBox spacing="5">
+                    <Label text="Email" />
+                    <TextField fx:id="txtEmail" promptText="Enter email" />
+                </VBox>
+
+                <VBox spacing="6">
+                    <Label text="Password" />
+                    <HBox spacing="8" alignment="CENTER_LEFT">
+
+                        <PasswordField fx:id="passwordField"
+                                       promptText="Enter password,must include letters and numbers"
+                                       styleClass="modern-field password-field"
+                                       maxWidth="650" prefWidth="650"/>
+
+                        <TextField fx:id="txtPassword"
+                                   visible="false"
+                                   managed="false"
+                                   styleClass="modern-field password-field-inside"
+                                   maxWidth="650" prefWidth="650"/>
+
+                        <Button fx:id="btnTogglePassword"
+                                onAction="#onTogglePassword"
+                                styleClass="eye-inline-btn"
+                                StackPane.alignment="CENTER_RIGHT">
+
+                            <graphic>
+                                <ImageView fx:id="eyeIcon"
+                                           fitWidth="18"
+                                           fitHeight="18"/>
+                            </graphic>
+
+                        </Button>
+
+                    </HBox>
+                </VBox>
+
+
+                <VBox spacing="5">
+                    <Label text="Department" />
+                    <ComboBox fx:id="combo" promptText="--Select Department--" />
+                </VBox>
+
+                <VBox spacing="5">
+                    <Label text="Subjects" />
+                    <ScrollPane fitToWidth="true" prefHeight="120" hbarPolicy="NEVER">
+                        <content>
+                            <FlowPane fx:id="subjectPane" hgap="10" vgap="10" prefWrapLength="320" />
+                        </content>
+                    </ScrollPane>
+                </VBox>
+
+            <VBox spacing="5">
+               <children>
+                  <Label text="Year" />
+                  <ComboBox fx:id="comboYear" promptText="--Select Year--" />
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <Label text="Date of Birth" />
+                  <DatePicker fx:id="dob" promptText="Choose your birthday" />
+               </children>
+            </VBox>
+
+                <VBox spacing="5">
+                    <Text fx:id="lblMessage" styleClass="message-text" wrappingWidth="300" />
+                </VBox>
+
+                <Button maxWidth="Infinity" onAction="#register" styleClass="register-btn" text="Register" />
+                <VBox.margin>
+                    <Insets left="70.0" />
+                </VBox.margin>
+            </VBox>
+
+        </StackPane>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,299 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #f3fff6, #ecfdf3, #f8fafc);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* page */
+.page {
+    -fx-background-color: transparent;
+}
+
+.page-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.section-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.status-label {
+    -fx-text-fill: #c62828;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+/* top action */
+.search-field {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #dbe5dd;
+    -fx-border-width: 1;
+    -fx-padding: 10 14 10 14;
+    -fx-font-size: 14px;
+    -fx-pref-width: 230;
+}
+
+.search-field:focused {
+    -fx-border-color: #66bb6a;
+}
+
+.search-btn,
+.refresh-btn {
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-padding: 10 18 10 18;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.search-btn {
+    -fx-background-color: linear-gradient(to right, #43a047, #66bb6a);
+    -fx-text-fill: white;
+}
+
+.search-btn:hover {
+    -fx-background-color: linear-gradient(to right, #388e3c, #57a95d);
+}
+
+.refresh-btn {
+    -fx-background-color: white;
+    -fx-text-fill: #2e7d32;
+    -fx-border-color: #86efac;
+    -fx-border-width: 1;
+}
+
+.refresh-btn:hover {
+    -fx-background-color: #f0fdf4;
+}
+
+/* left/right panel */
+.left-panel,
+.right-panel {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 22;
+    -fx-border-radius: 22;
+    -fx-border-color: #e5ece7;
+    -fx-border-width: 1;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 16, 0.2, 0, 3);
+}
+
+.left-panel {
+    -fx-pref-width: 370;
+    -fx-min-width: 340;
+    -fx-max-width: 390;
+}
+
+.right-panel {
+    -fx-pref-width: 760;
+}
+
+/* exam card list */
+.card-list {
+    -fx-background-color: transparent;
+}
+
+.exam-card {
+    -fx-background-color: white;
+    -fx-background-radius: 18;
+    -fx-border-color: #dfe6ee;
+    -fx-border-radius: 18;
+    -fx-padding: 16;
+    -fx-spacing: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 10, 0.18, 0, 2);
+}
+
+.exam-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(67,160,71,0.20), 16, 0.22, 0, 4);
+    -fx-border-color: #66bb6a;
+}
+
+.exam-card-active {
+    -fx-border-color: #43a047;
+    -fx-border-width: 2;
+    -fx-background-color: #f8fff8;
+}
+
+.exam-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.exam-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #4b5563;
+}
+
+.exam-tag {
+    -fx-background-color: #eef8ef;
+    -fx-text-fill: #2e7d32;
+    -fx-padding: 6 14 6 14;
+    -fx-background-radius: 14;
+    -fx-font-weight: bold;
+}
+
+.view-btn {
+    -fx-background-color: linear-gradient(to right, #43a047, #66bb6a);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 18;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.view-btn:hover {
+    -fx-background-color: linear-gradient(to right, #388e3c, #57a95d);
+}
+
+.missed-btn {
+    -fx-background-color: linear-gradient(to right, #b45309, #d97706);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 18;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.missed-btn:hover {
+    -fx-background-color: linear-gradient(to right, #92400e, #f59e0b);
+}
+
+/* table */
+.result-table {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1;
+}
+
+.result-table .column-header-background {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 16 16 0 0;
+}
+
+.result-table .column-header,
+.result-table .filler {
+    -fx-background-color: transparent;
+
+}
+
+.result-table .label {
+    -fx-text-fill: #1f2937;
+    -fx-font-weight: bold;
+}
+
+.result-table .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #eef2f7 transparent;
+}
+
+.result-table .table-row-cell:hover {
+    -fx-background-color: #f9fbfd;
+}
+
+.result-table .table-cell {
+    -fx-alignment: CENTER;
+    -fx-padding: 10 12 10 12;
+}
+
+/* scroll */
+.transparent-scroll {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.transparent-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.transparent-scroll > .corner {
+-fx-background-color: transparent;
+}
+
+.transparent-scroll .scroll-bar:vertical,
+.transparent-scroll .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.transparent-scroll .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.transparent-scroll .increment-button,
+.transparent-scroll .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.transparent-scroll .increment-arrow,
+.transparent-scroll .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+.transparent-scroll .thumb {
+    -fx-background-color: rgba(22, 163, 74, 0.35);
+    -fx-background-radius: 999;
+}
+
+.result-table .table-row-cell.row-excellent {
+    -fx-background-color: #e8f5e9;
+}
+
+.result-table .table-row-cell.row-good {
+    -fx-background-color: #e3f2fd;
+}
+
+.result-table .table-row-cell.row-pass {
+    -fx-background-color: #fff8e1;
+}
+
+.result-table .table-row-cell.row-fail {
+    -fx-background-color: #ffebee;
+}
+
+.result-table .table-row-cell.row-excellent:hover {
+    -fx-background-color: #dff3e3;
+}
+
+.result-table .table-row-cell.row-good:hover {
+    -fx-background-color: #dbeafe;
+}
+
+.result-table .table-row-cell.row-pass:hover {
+    -fx-background-color: #ffefc2;
+}
+
+.result-table .table-row-cell.row-fail:hover {
+    -fx-background-color: #ffe0e0;
+}
+
+.grade-excellent {
+    -fx-text-fill: #2e7d32;
+    -fx-font-weight: bold;
+}
+
+.grade-good {
+    -fx-text-fill: #1565c0;
+    -fx-font-weight: bold;
+}
+
+.grade-pass {
+    -fx-text-fill: #b26a00;
+    -fx-font-weight: bold;
+}
+
+.grade-fail {
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+}
+

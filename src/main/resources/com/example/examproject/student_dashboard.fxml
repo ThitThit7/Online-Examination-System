@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.Button?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.student.studentDashboardController"
+            stylesheets="@student_dashboard.css">
+
+    <top>
+        <fx:include source="student_nav.fxml"/>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" styleClass="page-scroll">
+            <content>
+                <VBox spacing="22" styleClass="page-root">
+                    <padding>
+                        <Insets top="28" right="28" bottom="28" left="28"/>
+                    </padding>
+
+                    <HBox alignment="CENTER_LEFT" styleClass="hero-card">
+                        <VBox spacing="6">
+                            <Label text="My Exams" styleClass="page-title"/>
+                            <Label text="Pending exams appear here." styleClass="page-subtitle"/>
+                        </VBox>
+
+                        <Region HBox.hgrow="ALWAYS"/>
+
+                        <VBox alignment="CENTER" spacing="4" styleClass="summary-box">
+                            <Label text="Pending Exams" styleClass="summary-label"/>
+                            <Label fx:id="lblPendingCount" text="0" styleClass="summary-value"/>
+                        </VBox>
+                    </HBox>
+
+                    <Label fx:id="lblNoExam"
+                           text="No exams available for your department and year."
+                           visible="false"
+                           managed="false"
+                           styleClass="no-exam"/>
+
+                    <VBox spacing="14" styleClass="section-card">
+                        <HBox alignment="CENTER_LEFT" spacing="10">
+                            <Label text="Upcoming / Not Answered Yet" styleClass="section-title"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <Button text="Refresh"
+                                    styleClass="refresh-btn"
+                                    onAction="#onRefreshDashboard"/>
+                        </HBox>
+
+                        <FlowPane fx:id="pendingContainer"
+                                  hgap="18"
+                                  vgap="18"
+                                  prefWrapLength="1100"/>
+                    </VBox>
+
+                    <HBox alignment="CENTER_RIGHT" spacing="12">
+                        <Button text="View Missed Exams"
+                                styleClass="view-missed-btn"
+                                onAction="#goMissedExams"/>
+
+                        <Button text="View Completed Exams"
+                                styleClass="view-completed-btn"
+                                onAction="#goCompletedExams"/>
+                    </HBox>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

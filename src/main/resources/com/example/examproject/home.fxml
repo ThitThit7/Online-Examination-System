@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fx:id="scroll" fitToWidth="true" hbarPolicy="NEVER" stylesheets="@home.css" vbarPolicy="AS_NEEDED" xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.examproject.homeController">
+
+    <VBox fx:id="page" spacing="0">
+        <BorderPane fx:id="homeSection" prefWidth="1000.0" stylesheets="@home.css">
+
+            <top>
+                <HBox alignment="CENTER_LEFT" prefHeight="77.0" prefWidth="1101.0" spacing="12" styleClass="nav">
+                    <padding><Insets bottom="12" left="18" right="18" top="12" /></padding>
+
+                    <Label styleClass="home-nav-title" text="🎓 Online Examination System" />
+                    <Region HBox.hgrow="ALWAYS" />
+
+                    <Button onAction="#scrollToFeature" styleClass="home-nav-btn" text="📋 Features" />
+                </HBox>
+            </top>
+
+            <center>
+                <HBox alignment="CENTER" prefHeight="429.0" prefWidth="1101.0" spacing="40" styleClass="content">
+                    <padding><Insets bottom="40.0" left="60.0" right="60.0" top="60.0" /></padding>
+               <ImageView fitHeight="458.0" fitWidth="502.0" pickOnBounds="true" preserveRatio="true">
+                  <image>
+                     <Image url="@../../../image/withoutbg.png" />
+                  </image>
+               </ImageView>
+
+                    <VBox alignment="CENTER_LEFT" spacing="16" HBox.hgrow="ALWAYS">
+                        <Label styleClass="hero-title" text="Online Examination System" wrapText="true" />
+                        <Label maxWidth="520" styleClass="hero-desc" text="Conduct exams, manage results, and simplify online assessments for students, teachers, and admin." wrapText="true" />
+
+                        <HBox alignment="CENTER_LEFT" spacing="14">
+                            <Button onAction="#goAdmin" styleClass="pill" text="👤 Admin" />
+                            <Button onAction="#goTeacher" styleClass="pill" text="👨‍🏫 Teacher" />
+                            <Button onAction="#goStudent" styleClass="pill" text="👥 Student" />
+                        </HBox>
+                    </VBox>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <BorderPane.margin>
+                  <Insets />
+               </BorderPane.margin>
+                </HBox>
+            </center>
+
+        </BorderPane>
+
+            <VBox fx:id="featureSection" spacing="20" styleClass="feature-section">
+                <padding><Insets bottom="60" left="60" right="60" top="60" /></padding>
+
+                <HBox alignment="CENTER">
+                    <Label prefHeight="55.0" prefWidth="143.0" styleClass="feature-title" text="Features" underline="true" />
+                </HBox>
+                <HBox alignment="CENTER" spacing="40" styleClass="feature-row">
+
+                    <VBox alignment="CENTER" spacing="14" styleClass="feature-card">
+                        <Label styleClass="feature-icon" text="👨‍🏫" textFill="#21803e" />
+                        <Label styleClass="feature-card-title" text="Teacher Management" />
+                        <Label maxWidth="240" styleClass="feature-card-desc" text="Teachers can create exams, assign questions, and view results." wrapText="true" />
+                    </VBox>
+
+                    <VBox alignment="CENTER" spacing="14" styleClass="feature-card">
+                        <Label styleClass="feature-icon" text="🎓" textFill="#21803e" />
+                        <Label styleClass="feature-card-title" text="Student Access" />
+                        <Label maxWidth="240" styleClass="feature-card-desc" text="Students can take assigned exams on scheduled dates only." wrapText="true" />
+                    </VBox>
+
+                    <VBox alignment="CENTER" spacing="14" styleClass="feature-card">
+                        <Label styleClass="feature-icon" text="📊" textFill="#21803e" />
+                        <Label styleClass="feature-card-title" text="Results-Reports" />
+                        <Label maxWidth="240" styleClass="feature-card-desc" text="Admin and teachers can view student performance and generate reports." wrapText="true" />
+                    </VBox>
+
+                </HBox>
+            </VBox>
+
+
+    </VBox>
+</ScrollPane>

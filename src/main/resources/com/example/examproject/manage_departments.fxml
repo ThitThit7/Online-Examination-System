@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="700" prefWidth="1100" stylesheets="@manageDepartment.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.examproject.admin.manageDepartmentController">
+
+    <top>
+        <fx:include source="admin_nav.fxml"/>
+    </top>
+
+    <center>
+        <VBox alignment="TOP_CENTER" spacing="25" styleClass="page">
+            <padding>
+                <Insets bottom="40" left="60" right="60" top="40" />
+            </padding>
+
+            <VBox styleClass="card">
+                <HBox styleClass="card-header">
+                    <Label styleClass="card-header-text" text="Manage Departments" />
+                </HBox>
+
+                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="card-body">
+                    <TextField fx:id="txtCourse" promptText="Enter Department Name" HBox.hgrow="ALWAYS" />
+                    <Button fx:id="btnAddCourse" styleClass="my-btn" text="+ Add Department" />
+                </HBox>
+
+                <TableView fx:id="courseTable" prefHeight="200">
+                    <columns>
+                        <TableColumn fx:id="colCourseNo" prefWidth="80" text="#" />
+                        <TableColumn fx:id="colCourseName" prefWidth="650" text="Department Name" />
+                        <TableColumn fx:id="colCourseActions" prefWidth="200" text="Actions" />
+                    </columns>
+                </TableView>
+
+            </VBox>
+
+            <VBox styleClass="card">
+
+                <HBox styleClass="card-header">
+                    <Label styleClass="card-header-text" text="Manage Subjects" />
+                </HBox>
+
+                <VBox spacing="10" styleClass="card-body">
+
+                    <ComboBox fx:id="comboCourse" promptText="-- Select Department --" />
+
+                    <HBox spacing="10">
+                        <TextField fx:id="txtSubject" promptText="Enter Subject Name" HBox.hgrow="ALWAYS" />
+
+                        <Button fx:id="btnAddSubject" styleClass="my-btn" text="+ Add Subject" />
+                    </HBox>
+
+                </VBox>
+
+                <TableView fx:id="subjectTable" prefHeight="200">
+                    <columns>
+                        <TableColumn fx:id="colSubNo" prefWidth="80" text="#" />
+                        <TableColumn fx:id="colSubName" prefWidth="350" text="Subject Name" />
+                        <TableColumn fx:id="colSubCourse" prefWidth="350" text="Department" />
+                        <TableColumn fx:id="colSubActions" prefWidth="150" text="Actions" />
+                    </columns>
+                </TableView>
+
+            </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

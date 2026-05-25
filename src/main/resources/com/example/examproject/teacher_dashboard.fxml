@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.layout.HBox?>
+<BorderPane prefHeight="650" prefWidth="1100"
+            stylesheets="@teacher_dashboard.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.teacher.teacherDashboardController">
+
+    <top>
+        <fx:include source="teacher_nav.fxml"/>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="35" styleClass="page" BorderPane.alignment="CENTER">
+
+            <padding>
+                <Insets top="150" bottom="40" left="40" right="40"/>
+            </padding>
+
+            <Label text="Teacher Overview" styleClass="page-title"/>
+
+            <HBox alignment="CENTER" spacing="40">
+
+                <VBox alignment="CENTER"
+                      spacing="12"
+                      styleClass="card-blue"
+                      onMouseClicked="#viewExam">
+
+                    <Label text="📝" styleClass="icon"/>
+                    <Label text="Total Exams Created" styleClass="card-title"/>
+                    <Label fx:id="lblTotalExams" text="0" styleClass="card-number"/>
+
+                </VBox>
+
+                <VBox alignment="CENTER"
+                      spacing="12"
+                      styleClass="card-green"
+                      onMouseClicked="#viewStudent">
+
+                    <Label text="👥" styleClass="icon"/>
+                    <Label text="Students Appeared" styleClass="card-title"/>
+                    <Label fx:id="lblStudentsAppeared" text="0" styleClass="card-number"/>
+
+                </VBox>
+
+                <VBox alignment="CENTER"
+                      spacing="12"
+                      styleClass="card-gold"
+                      onMouseClicked="#viewPassRate">
+
+                    <Label text="📈" styleClass="icon"/>
+                    <Label text="Pass Rate" styleClass="card-title"/>
+                    <Label fx:id="lblPassRate" text="0%" styleClass="card-number"/>
+
+                </VBox>
+
+            </HBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

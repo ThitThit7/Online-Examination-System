@@ -1,0 +1,48 @@
+.page {
+    -fx-background-color: linear-gradient(to bottom right, #f3fff6, #ecfdf3, #f8fafc);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 15, 0.2, 0, 5);
+    -fx-padding: 0;
+    -fx-pref-width: 900;
+}
+
+.card-header {
+    -fx-background-color: linear-gradient(to right, #14532d, #16a34a);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 14;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.card-header-text {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.card-body {
+    -fx-padding: 15;
+}
+
+.my-btn {
+    -fx-background-color: linear-gradient(to right, #14532d, #16a34a);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 6 14 6 14;
+    -fx-background-radius : 20;
+}
+
+.my-btn:hover {
+    -fx-background-color: linear-gradient(to right, #166534, #22c55e);
+}
+
+.my-btn:pressed{
+    -fx-background-color: #14532d;
+}

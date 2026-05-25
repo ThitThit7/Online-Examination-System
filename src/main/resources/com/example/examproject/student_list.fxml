@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefWidth="1200.0" prefHeight="720.0"
+            stylesheets="@teacher_list.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.admin.studentListController">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="nav-bar">
+            <padding>
+                <Insets top="16" right="24" bottom="16" left="24"/>
+            </padding>
+
+            <Label text="Admin Dashboard" styleClass="nav-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="🎨 Dashboard" styleClass="nav-btn" onAction="#onDashboard"/>
+            <Button text="👥 Students" styleClass="nav-btn-active" disable="true"/>
+            <Button text="🚪 Logout" styleClass="nav-btn" onAction="#onLogout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="18" styleClass="page">
+            <padding>
+                <Insets top="22" left="26" right="26" bottom="22"/>
+            </padding>
+
+            <HBox styleClass="headerCard" alignment="CENTER_LEFT" spacing="10">
+                <Label text="👥" styleClass="headerIcon"/>
+                <Label text="Student List" styleClass="headerTitle"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Refresh" styleClass="btnSecondary" onAction="#onRefresh"/>
+                <Button text="🗑 Recycle Bin" fx:id="btnRecycle"
+                        onAction="#openRecycleBin"
+                        styleClass="btnSecondary"/>
+            </HBox>
+            <Label text="Monitor all students by department, subject, and year."
+                   styleClass="page-subtitle"/>
+
+            <VBox styleClass="tableCard" spacing="16">
+                <padding>
+                    <Insets top="18" left="18" right="18" bottom="18"/>
+                </padding>
+
+                <HBox alignment="CENTER_LEFT" spacing="10">
+                    <Label text="Filter Students" styleClass="section-title"/>
+                </HBox>
+
+                <HBox spacing="14" alignment="CENTER_LEFT">
+                    <ComboBox fx:id="comboDepartment"
+                              promptText="All Departments"
+                              prefWidth="220"/>
+
+                    <ComboBox fx:id="comboSubject"
+                              promptText="All Subjects"
+                              prefWidth="220"/>
+
+                    <ComboBox fx:id="comboYear"
+                              promptText="All Years"
+                              prefWidth="180"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <TextField fx:id="txtSearch"
+                               promptText="Search name/email..."
+                               prefWidth="260"/>
+
+                    <Button text="Clear" styleClass="btnSecondary" onAction="#onClearSearch"/>
+                </HBox>
+
+                <Label fx:id="lblFilterInfo"
+                       text="All Departments • All Subjects • All Years"
+                       styleClass="filter-info-label"/>
+                <TableView fx:id="studentTable" styleClass="table" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colNo" text="id" prefWidth="55"/>
+                        <TableColumn fx:id="colName" text="Student Name" prefWidth="120"/>
+                        <TableColumn fx:id="colEmail" text="Email" prefWidth="180"/>
+                        <TableColumn fx:id="colCourse" text="Department" prefWidth="90"/>
+                        <TableColumn fx:id="colSubject" text="Subject" prefWidth="240"/>
+                        <TableColumn fx:id="colYear" text="Year" prefWidth="85"/>
+                        <TableColumn fx:id="colDob" text="Date of Birth" prefWidth="100"/>
+                        <TableColumn fx:id="colRegisterDate" text="Registered date" prefWidth="100"/>
+                        <TableColumn fx:id="colStatus" text="Status" prefWidth="80"/>
+                        <TableColumn fx:id="colActions" text="Actions" prefWidth="160"/>
+                    </columns>
+                </TableView>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>

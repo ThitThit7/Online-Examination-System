@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Background?>
+<?import javafx.scene.layout.BackgroundFill?>
+<?import javafx.scene.layout.CornerRadii?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<StackPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.examproject.student.scoreController">
+
+   <padding>
+      <Insets top="30" right="20" bottom="30" left="20"/>
+   </padding>
+
+   <background>
+      <Background>
+         <fills>
+            <BackgroundFill>
+               <fill>
+                  <Color red="0.96" green="0.96" blue="0.96" opacity="1.0"/>
+               </fill>
+            </BackgroundFill>
+         </fills>
+      </Background>
+   </background>
+
+   <children>
+      <VBox alignment="TOP_CENTER" maxWidth="400" prefWidth="360" spacing="12">
+         <padding>
+            <Insets top="20" right="25" bottom="20" left="25"/>
+         </padding>
+
+         <background>
+            <Background>
+               <fills>
+                  <BackgroundFill fill="WHITE">
+                     <radii>
+                        <CornerRadii radius="12"/>
+                     </radii>
+                  </BackgroundFill>
+               </fills>
+            </Background>
+         </background>
+
+         <children>
+
+            <Label text="YOUR SCORE" textFill="#098f10" underline="true" style="-fx-font-weight: bold;">
+               <font>
+                  <Font size="23"/>
+               </font>
+            </Label>
+
+            <GridPane hgap="10" vgap="10">
+               <columnConstraints>
+                  <ColumnConstraints prefWidth="140"/>
+                  <ColumnConstraints prefWidth="140"/>
+               </columnConstraints>
+
+               <rowConstraints>
+                  <RowConstraints/>
+                  <RowConstraints/>
+                  <RowConstraints/>
+                  <RowConstraints/>
+               </rowConstraints>
+
+               <children>
+                  <Label text="Mark :" style="-fx-font-weight: bold;" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                  <Label fx:id="lblMark" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                  <Label text="Correct Answers :" style="-fx-font-weight: bold;" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                  <Label fx:id="lblCorrect" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                  <Label text="Wrong Answers :" style="-fx-font-weight: bold;" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                  <Label fx:id="lblWrong" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                  <Label text="Percentage :" style="-fx-font-weight: bold;" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                  <Label fx:id="lblPercentage" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+               </children>
+            </GridPane>
+
+            <PieChart fx:id="resultChart" prefHeight="220" prefWidth="280" labelsVisible="true" legendVisible="true"/>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

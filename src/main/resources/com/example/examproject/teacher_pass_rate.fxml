@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.TextField?>
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.teacher.teacherPassRateController"
+            stylesheets="@teacher_pass_rate.css">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="nav-bar">
+            <padding>
+                <Insets top="16" right="24" bottom="16" left="24"/>
+            </padding>
+
+            <Label fx:id="lblAvatar" styleClass="nav-avatar" text="T" />
+            <Label fx:id="lblUser" styleClass="nav-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="🎨 Dashboard" styleClass="nav-btn" onAction="#onDashboard"/>
+            <Button text="📈 Pass rate" styleClass="nav-btn-active" disable="true"/>
+            <Button text="🚪 Logout" styleClass="nav-btn" onAction="#onLogout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="22" styleClass="page-box">
+            <padding>
+                <Insets top="28" right="30" bottom="30" left="30"/>
+            </padding>
+
+            <Label text="Exam Pass Rate Overview" styleClass="page-title"/>
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <VBox spacing="8" styleClass="summary-card">
+                    <Label text="Total Exams" styleClass="summary-title"/>
+                    <Label fx:id="lblTotalExams" text="0" styleClass="summary-value"/>
+                </VBox>
+
+                <VBox spacing="8" styleClass="summary-card">
+                    <Label text="Overall Pass Rate" styleClass="summary-title"/>
+                    <Label fx:id="lblAveragePassRate" text="0%" styleClass="summary-value"/>
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <TextField fx:id="txtSearch"
+                           promptText="Search exam, subject, year, status..."
+                           styleClass="search-field"/>
+
+                <Button text="Refresh"
+                        styleClass="refresh-btn"
+                        onAction="#onRefresh"/>
+
+                <Button text="View Line Chart"
+                        styleClass="chart-open-btn"
+                        onAction="#onViewChart"/>
+            </HBox>
+
+            <VBox spacing="12" styleClass="content-card">
+                <Label text="My Exams Pass Rate" styleClass="section-title"/>
+
+                <ScrollPane fitToWidth="true"
+                            hbarPolicy="NEVER"
+                            VBox.vgrow="ALWAYS"
+                            styleClass="transparent-scroll">
+                    <content>
+                        <FlowPane fx:id="cardContainer"
+                                  hgap="18"
+                                  vgap="18"
+                                  prefWrapLength="1100"
+                                  styleClass="card-wrap">
+                            <padding>
+                                <Insets top="10" right="10" bottom="10" left="10"/>
+                            </padding>
+                        </FlowPane>
+                    </content>
+                </ScrollPane>
+            </VBox>
+
+            <Label fx:id="lblMessage" text="" styleClass="message-label"/>
+        </VBox>
+    </center>
+
+</BorderPane>

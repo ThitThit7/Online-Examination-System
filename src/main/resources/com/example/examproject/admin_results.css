@@ -1,0 +1,293 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #f3fff6, #eefaf1, #f8fafc);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.page-wrap {
+    -fx-background-color: transparent;
+}
+
+.page-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #111827;
+}
+
+.page-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #6b7280;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #111827;
+}
+
+.filter-card,
+.table-card{
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-background-radius: 22;
+    -fx-border-radius: 22;
+    -fx-border-color: #e3ece5;
+    -fx-border-width: 1;
+    -fx-padding: 18;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.06), 18, 0.12, 0, 4);
+}
+
+.side-card {
+    -fx-background-color: rgba(255,255,255,0.96);
+    -fx-background-radius: 22;
+    -fx-border-radius: 22;
+    -fx-border-color: #e3ece5;
+    -fx-border-width: 1;
+    -fx-padding: 18 18 24 18;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.06), 18, 0.12, 0, 4);
+}
+
+.combo-box,
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #d9e4da;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 14px;
+}
+
+.combo-box:focused,
+.text-field:focused {
+    -fx-border-color: #22c55e;
+    -fx-effect: dropshadow(gaussian, rgba(34,197,94,0.12), 10, 0.15, 0, 0);
+}
+
+.refresh-btn,
+.reset-btn {
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-cursor: hand;
+}
+
+.refresh-btn {
+    -fx-background-color: linear-gradient(to right, #166534, #22c55e);
+    -fx-text-fill: white;
+}
+
+.refresh-btn:hover {
+    -fx-background-color: linear-gradient(to right, #14532d, #16a34a);
+}
+
+.reset-btn {
+    -fx-background-color: linear-gradient(to right, #6b7280, #9ca3af);
+    -fx-text-fill: white;
+}
+
+.reset-btn:hover {
+    -fx-background-color: linear-gradient(to right, #4b5563, #6b7280);
+}
+
+.result-table {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-table-cell-border-color: #eef2f7;
+    -fx-padding: 6;
+}
+
+.result-table .column-header-background {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 14 14 0 0;
+    -fx-padding: 6 0 6 0;
+}
+
+.result-table .column-header,
+.result-table .filler {
+    -fx-background-color: transparent;
+    -fx-size: 44;
+    -fx-border-color: transparent transparent #e5e7eb transparent;
+}
+
+.result-table .column-header .label {
+    -fx-text-fill: #1f2937;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8;
+}
+
+.result-table .table-cell {
+    -fx-text-fill: #374151;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8 10 8 10;
+}
+
+.result-table .scroll-bar:horizontal,
+.result-table .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.result-table .thumb {
+    -fx-background-color: rgba(100, 116, 139, 0.35);
+    -fx-background-radius: 999;
+}
+
+.status-label {
+    -fx-text-fill: #991b1b;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+.side-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #111827;
+}
+
+.meta-key {
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #374151;
+}
+
+.meta-value {
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #166534;
+}
+
+.chart {
+    -fx-background-color: transparent;
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: #edf2f7;
+}
+
+.axis {
+    -fx-tick-label-fill: #6b7280;
+    -fx-font-size: 11px;
+}
+
+
+.table-row-cell:selected {
+    -fx-background-color: #bbf7d0 !important;
+}
+
+.table-row-cell:hover {
+    -fx-opacity: 0.95;
+}
+
+.result-table .table-row-cell.row-excellent {
+    -fx-background-color: #e8f5e9;
+}
+
+.result-table .table-row-cell.row-good {
+    -fx-background-color: #e3f2fd;
+}
+
+.result-table .table-row-cell.row-pass {
+    -fx-background-color: #fff8e1;
+}
+
+.result-table .table-row-cell.row-fail {
+    -fx-background-color: #ffebee;
+}
+
+.result-table .table-row-cell.row-excellent:hover {
+    -fx-background-color: #dff3e3;
+}
+
+.result-table .table-row-cell.row-good:hover {
+    -fx-background-color: #dbeafe;
+}
+
+.result-table .table-row-cell.row-pass:hover {
+    -fx-background-color: #ffefc2;
+}
+
+.result-table .table-row-cell.row-fail:hover {
+    -fx-background-color: #ffe0e0;
+}
+
+.result-table .table-row-cell:selected {
+    -fx-background-insets: 0;
+}
+
+.result-table .table-row-cell.row-excellent:selected {
+    -fx-background-color: #c8e6c9;
+}
+
+.result-table .table-row-cell.row-good:selected {
+    -fx-background-color: #bfdbfe;
+}
+
+.result-table .table-row-cell.row-pass:selected {
+    -fx-background-color: #fde68a;
+}
+
+.result-table .table-row-cell.row-fail:selected {
+    -fx-background-color: #fecaca;
+}
+
+.default-color0.chart-bar {
+    -fx-bar-fill: linear-gradient(to top, #22c55e, #86efac);
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.chart-category-axis .axis-label,
+.chart-number-axis .axis-label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.axis {
+    -fx-tick-label-fill: #64748b;
+    -fx-font-size: 12px;
+}
+
+.grade-chart {
+    -fx-pref-height: 220;
+    -fx-min-height: 220;
+    -fx-max-height: 220;
+    -fx-background-color: transparent;
+}
+
+.grade-chart .chart-content {
+    -fx-padding: 10 10 10 10;
+}
+
+.grade-chart .chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.grade-chart .chart-vertical-grid-lines,
+.grade-chart .chart-horizontal-grid-lines {
+    -fx-stroke: #e5e7eb;
+}
+
+.grade-chart .axis {
+    -fx-tick-label-fill: #64748b;
+    -fx-font-size: 11px;
+}
+
+.grade-chart .axis-label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+}
+

@@ -1,0 +1,100 @@
+.topbar{
+    -fx-background-color: #3b1b62;
+}
+
+.brand{
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.navBtnActive{
+    -fx-background-color: rgba(255,255,255,0.18);
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-font-size: 13px;
+}
+
+.page{
+    -fx-background-color: linear-gradient(to bottom right, #f3fff6, #ecfdf3, #f8fafc);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.titleCard{
+    -fx-background-color: linear-gradient(to right, #14532d, #16a34a);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 14;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.titleText{
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.tableCard{
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 16, 0.25, 0, 5);
+}
+
+.table-row-cell:hover {
+    -fx-background-color: rgba(102,204,0,0.25);
+    -fx-text-fill:black;
+}
+
+.tableCard .table-cell{
+    -fx-alignment : CENTER;
+}
+
+.table-view{
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+.tableCard .scroll-bar:horizontal,
+.tableCard .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+.tableCard .thumb {
+    -fx-background-color: rgba(100, 116, 139, 0.35);
+    -fx-background-radius: 999;
+}
+
+.btnSecondary{
+    -fx-background-color: #e9e9ef;
+    -fx-background-radius: 8;
+}
+
+.btn-approve {
+    -fx-background-color: #2e7d32;
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 16;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+}
+
+.btn-approve:hover {
+    -fx-background-color: #1b5e20;
+}
+
+.btn-reject {
+    -fx-background-color: #c62828;
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 6 16;
+    -fx-background-radius: 20;
+    -fx-cursor: hand;
+}
+
+.btn-reject:hover {
+    -fx-background-color: #8e0000;
+}
+

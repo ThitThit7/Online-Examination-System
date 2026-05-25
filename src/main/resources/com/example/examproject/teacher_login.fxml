@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Background?>
+<?import javafx.scene.layout.BackgroundFill?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.CornerRadii?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<?import javafx.scene.text.Text?>
+<BorderPane stylesheets="@login.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.examproject.teacher.teacherLoginController">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" prefHeight="70" spacing="15" styleClass="nav" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets bottom="20" left="25" right="25" top="20" />
+            </padding>
+
+            <background>
+                <javafx.scene.layout.Background>
+                    <fills>
+                        <javafx.scene.layout.BackgroundFill>
+                            <fill>
+                                <Color red="0.294" green="0.122" blue="0.471" opacity="1.0" />
+                            </fill>
+                        </javafx.scene.layout.BackgroundFill>
+                    </fills>
+                </javafx.scene.layout.Background>
+            </background>
+
+            <Label text="🎓 Online Examination System" styleClass="navText">
+                <font>
+                    <Font name="System Bold" size="22" />
+                </font>
+            </Label>
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane>
+            <padding>
+                <Insets bottom="30" left="20" right="20" top="30" />
+            </padding>
+
+            <background>
+                <javafx.scene.layout.Background>
+                    <fills>
+                        <javafx.scene.layout.BackgroundFill>
+                            <fill>
+                                <Color red="0.96" green="0.96" blue="0.96" opacity="1.0" />
+                            </fill>
+                        </javafx.scene.layout.BackgroundFill>
+                    </fills>
+                </javafx.scene.layout.Background>
+            </background>
+
+            <VBox alignment="CENTER" maxHeight="300" maxWidth="400" spacing="15">
+                <padding>
+                    <Insets bottom="35" left="35" right="35" top="35" />
+                </padding>
+
+                <background>
+                    <javafx.scene.layout.Background>
+                        <fills>
+                            <javafx.scene.layout.BackgroundFill>
+                                <fill>
+                                    <Color fx:constant="WHITE" />
+                                </fill>
+                                <radii>
+                                    <javafx.scene.layout.CornerRadii radius="12" />
+                                </radii>
+                            </javafx.scene.layout.BackgroundFill>
+                        </fills>
+                    </javafx.scene.layout.Background>
+                </background>
+
+                <HBox alignment="CENTER" spacing="8">
+                    <Label text="👨‍🏫 Teacher Login" textFill="#287023">
+                        <font>
+                            <Font name="System Bold" size="22" />
+                        </font>
+                    </Label>
+                </HBox>
+
+                <VBox spacing="6">
+                    <Label text="Teacher email" />
+                    <TextField fx:id="emailField" promptText="Enter email" />
+                </VBox>
+
+                <VBox spacing="6">
+                    <Label text="Password" />
+                    <HBox spacing="8" alignment="CENTER_LEFT">
+
+                        <PasswordField fx:id="passwordField"
+                                       promptText="Enter password,must include letters and numbers"
+                                       styleClass="modern-field password-field"
+                                       maxWidth="650" prefWidth="650"/>
+
+                        <TextField fx:id="txtPasswordVisible"
+                                   visible="false"
+                                   managed="false"
+                                   styleClass="modern-field password-field-inside"
+                                   maxWidth="650" prefWidth="650"/>
+
+                        <Button fx:id="btnTogglePassword"
+                                onAction="#onTogglePassword"
+                                styleClass="eye-inline-btn"
+                                StackPane.alignment="CENTER_RIGHT">
+
+                            <graphic>
+                                <ImageView fx:id="eyeIcon"
+                                           fitWidth="18"
+                                           fitHeight="18"/>
+                            </graphic>
+
+                        </Button>
+
+                    </HBox>
+                </VBox>
+
+
+
+                <Button fx:id="loginBtn" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#onLogin" styleClass="login" text="Login" >
+                    <font>
+                        <Font name="System Bold" size="14" />
+                    </font>
+                    <padding>
+                        <Insets bottom="10" left="10" right="10" top="10" />
+                    </padding>
+                    <background>
+                        <javafx.scene.layout.Background>
+                            <fills>
+                                <javafx.scene.layout.BackgroundFill>
+                                    <fill>
+                                        <Color red="0.294" green="0.122" blue="0.471" opacity="1.0" />
+                                    </fill>
+                                </javafx.scene.layout.BackgroundFill>
+                            </fills>
+                        </javafx.scene.layout.Background>
+                    </background>
+                </Button>
+
+                <VBox spacing="5">
+                    <Text fx:id="lblError" text="" visible="false"
+                          managed="false" wrappingWidth="300"
+                          style="-fx-fill: red; -fx-font-size: 13px;" />
+                </VBox>
+
+            <HBox alignment="BOTTOM_CENTER" prefHeight="111.0" prefWidth="305.0">
+               <children>
+                  <Label text="Don't have an account? " />
+                  <Hyperlink onAction="#goRegister" text="Register Here" underline="true">
+                     <padding>
+                        <Insets top="5.0" />
+                     </padding>
+                  </Hyperlink>
+               </children>
+            </HBox>
+
+            </VBox>
+        </StackPane>
+    </center>
+
+</BorderPane>

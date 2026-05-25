@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane stylesheets="@view_question.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.teacher.viewQuestionController">
+
+    <top>
+        <fx:include source="teacher_nav.fxml"/>
+    </top>
+
+    <center>
+        <VBox alignment="TOP_CENTER" spacing="16" styleClass="page-wrap">
+            <padding>
+                <Insets top="20" right="25" bottom="20" left="25"/>
+            </padding>
+
+            <VBox maxWidth="960" prefWidth="960" spacing="10" styleClass="hero-toolbar-card">
+                <VBox alignment="CENTER" spacing="6">
+                    <Label text="Questions List" styleClass="page-title"/>
+                    <Label fx:id="lblExamInfo" styleClass="page-subtitle"/>
+                </VBox>
+
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Button text="Refresh"
+                            onAction="#onRefresh"
+                            styleClass="secondary-btn"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Label fx:id="lblMessage"
+                           styleClass="toolbar-message"/>
+                </HBox>
+            </VBox>
+
+            <VBox maxWidth="960" prefWidth="960" spacing="14" styleClass="question-card-shell">
+                <ScrollPane fx:id="scrollPane"
+                            fitToWidth="true"
+                            pannable="true"
+                            hbarPolicy="NEVER"
+                            vbarPolicy="AS_NEEDED"
+                            prefHeight="500"
+                            styleClass="question-scroll">
+
+                    <content>
+                        <VBox fx:id="questionCardContainer"
+                              spacing="16"
+                              fillWidth="true"
+                              styleClass="question-list">
+                            <padding>
+                                <Insets top="10" right="10" bottom="10" left="10"/>
+                            </padding>
+                        </VBox>
+                    </content>
+                </ScrollPane>
+
+                <HBox alignment="CENTER_LEFT" spacing="10">
+                    <Button onAction="#goBack"
+                            prefWidth="150"
+                            styleClass="secondary-btn"
+                            text="⬅️ Back"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Button fx:id="submit"
+                            onAction="#onSubmit"
+                            prefWidth="110"
+                            styleClass="submit-btn"
+                            text="Submit"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

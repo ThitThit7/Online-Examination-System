@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.admin.adminDashboardController"
+            stylesheets="@admin_dashboard.css"
+            styleClass="root">
+
+    <top>
+        <fx:include source="admin_nav.fxml"/>
+    </top>
+
+    <center>
+        <VBox alignment="TOP_CENTER" spacing="26" styleClass="page-wrap" >
+            <padding>
+                <Insets top="100" right="24" bottom="34" left="24"/>
+            </padding>
+
+            <VBox alignment="CENTER" spacing="8">
+                <Label text="ADMIN OVERVIEW" styleClass="page-title"/>
+            </VBox>
+
+            <HBox alignment="CENTER" spacing="22">
+                <VBox fx:id="cardTotalTeachers"
+                      alignment="CENTER"
+                      spacing="10"
+                      styleClass="card-blue"
+                      onMouseClicked="#teacherList">
+                    <Label text="👨‍🏫" styleClass="icon"/>
+                    <Label text="Total Teachers" styleClass="card-title"/>
+                    <Label fx:id="lblTotalTeachers" text="0" styleClass="card-number"/>
+                </VBox>
+
+                <VBox alignment="CENTER"
+                      spacing="10"
+                      styleClass="card-green"
+                      onMouseClicked="#studentList">
+                    <Label text="👥" styleClass="icon"/>
+                    <Label text="Total Students" styleClass="card-title"/>
+                    <Label fx:id="lblTotalStudents" text="0" styleClass="card-number"/>
+                </VBox>
+
+                <VBox alignment="CENTER"
+                      spacing="10"
+                      styleClass="card-gold"
+                      onMouseClicked="#examList">
+                    <Label text="📝" styleClass="icon"/>
+                    <Label text="Total Exams" styleClass="card-title"/>
+                    <Label fx:id="lblTotalExams" text="0" styleClass="card-number"/>
+                </VBox>
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="22">
+                <VBox alignment="CENTER"
+                      spacing="10"
+                      styleClass="card-orange"
+                      onMouseClicked="#pendingTeacher">
+                    <Label text="⏳" styleClass="icon"/>
+                    <Label text="Pending Teachers" styleClass="card-title"/>
+                    <Label fx:id="lblPendingTeachers" text="0" styleClass="card-number"/>
+                </VBox>
+
+                <VBox alignment="CENTER"
+                      spacing="10"
+                      styleClass="card-purple"
+                      onMouseClicked="#pendingStudent">
+                    <Label text="⏳" styleClass="icon"/>
+                    <Label text="Pending Students" styleClass="card-title"/>
+                    <Label fx:id="lblPendingStudents" text="0" styleClass="card-number"/>
+                </VBox>
+            </HBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

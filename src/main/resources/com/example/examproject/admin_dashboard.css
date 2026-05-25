@@ -1,0 +1,94 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #f3fff6, #f8fffb, #eefbf3);
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.page-wrap {
+    -fx-background-color: transparent;
+}
+
+.page-title {
+    -fx-text-fill: #14532d;
+    -fx-font-size: 22px;
+    -fx-font-weight: 800;
+}
+
+.page-subtitle {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.card-blue,
+.card-green,
+.card-gold,
+.card-orange,
+.card-purple {
+    -fx-pref-width: 210px;
+    -fx-pref-height: 155px;
+    -fx-min-width: 210px;
+    -fx-min-height: 155px;
+    -fx-max-width: 210px;
+    -fx-max-height: 155px;
+
+    -fx-alignment: CENTER;
+    -fx-spacing: 10px;
+    -fx-padding: 20px;
+
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-width: 1.5px;
+    -fx-cursor: hand;
+
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.12), 18, 0.18, 0, 5);
+}
+
+.card-blue:hover,
+.card-green:hover,
+.card-gold:hover,
+.card-orange:hover,
+.card-purple:hover {
+    -fx-translate-y: -4;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.20), 22, 0.22, 0, 7);
+}
+
+.card-blue {
+    -fx-border-color: #93c5fd;
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #eff6ff);
+}
+
+.card-green {
+    -fx-border-color: #86efac;
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #f0fdf4);
+}
+
+.card-gold {
+    -fx-border-color: #fcd34d;
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #fffbeb);
+}
+
+.card-orange {
+    -fx-border-color: #fdba74;
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #fff7ed);
+}
+
+.card-purple {
+    -fx-border-color: #c4b5fd;
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #f5f3ff);
+}
+
+.icon {
+    -fx-font-size: 28px;
+}
+
+.card-title {
+    -fx-text-fill: #1e293b;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+}
+
+.card-number {
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 30px;
+    -fx-font-weight: 800;
+}

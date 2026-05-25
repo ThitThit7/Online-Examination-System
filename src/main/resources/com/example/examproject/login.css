@@ -1,0 +1,54 @@
+.modern-field {
+    -fx-pref-height: 46px;
+    -fx-background-color: white;
+    -fx-border-color: #d8e1ea;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-size: 14px;
+}
+
+.password-field-inside {
+    -fx-padding: 0 46 0 12;
+}
+
+.eye-inline-btn {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #dbeafe;
+    -fx-border-width: 1;
+    -fx-background-radius: 999;
+    -fx-border-radius: 999;
+    -fx-padding: 5;
+    -fx-cursor: hand;
+}
+
+.eye-inline-btn:hover {
+    -fx-background-color: #ecfdf5;
+    -fx-border-color: #22c55e;
+}
+
+.nav{
+    -fx-background-color: #166534;
+}
+
+.navText{
+    -fx-text-fill: white;
+}
+
+.exitBtn{
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+}
+.exitBtn:hover{
+    -fx-underline: true;
+}
+
+.login{
+    -fx-background-color: #166534 ;
+    -fx-text-fill: white;
+}
+
+.login:hover{
+    -fx-background-color: #039137;
+}

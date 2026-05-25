@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.examproject.admin.StudentRecycleBinController"
+            stylesheets="@recycle_bin.css">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="nav-bar">
+            <padding>
+                <Insets top="16" right="24" bottom="16" left="24"/>
+            </padding>
+
+            <Label text="Admin Dashboard" styleClass="nav-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="🎨 Dashboard" styleClass="nav-btn" onAction="#onDashboard"/>
+            <Button text="🗑 Recycle Bin" styleClass="nav-btn-active" disable="true"/>
+            <Button text="🚪 Logout" styleClass="nav-btn" onAction="#onLogout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="15">
+
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+
+            <HBox styleClass="headerCard" alignment="CENTER_LEFT" spacing="10">
+                <Label text="👥" styleClass="headerIcon"/>
+                <Label text="Deleted Student List" styleClass="headerTitle"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Back" onAction="#onBack" styleClass="btnSecondary"/>
+            </HBox>
+
+        <VBox styleClass="tableCard" spacing="16">
+            <padding>
+                <Insets top="18" left="18" right="18" bottom="18"/>
+            </padding>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+
+                <ComboBox fx:id="yearFilter" promptText="All Years"/>
+                <TextField fx:id="searchField" promptText="Search name/email..." HBox.hgrow="ALWAYS"/>
+
+                <Button text="Clear" onAction="#handleClear" styleClass="btnSecondary"/>
+            </HBox>
+
+            <TableView fx:id="table" VBox.vgrow="ALWAYS" styleClass="table">
+
+                <columns>
+                    <TableColumn fx:id="colId" text="id" prefWidth="50"/>
+                    <TableColumn fx:id="colName" text="Student Name" prefWidth="150"/>
+                    <TableColumn fx:id="colEmail" text="Email" prefWidth="200"/>
+                    <TableColumn fx:id="colYear" text="Year" prefWidth="100"/>
+                    <TableColumn fx:id="colDob" text="Date of Birth" prefWidth="120"/>
+                    <TableColumn fx:id="colRegisterDate" text="Registered Date" prefWidth="120"/>
+                    <TableColumn fx:id="colDeleteDate" text="Deleted Date" prefWidth="160"/>
+                    <TableColumn fx:id="colAction" text="Actions" prefWidth="200"/>
+                </columns>
+
+            </TableView>
+        </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.control.Button?>
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.teacher.studentsAppearedChartController"
+            stylesheets="@students_appeared_chart.css">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="nav-bar">
+            <padding>
+                <Insets top="16" right="24" bottom="16" left="24"/>
+            </padding>
+
+            <Label fx:id="lblAvatar" styleClass="nav-avatar" text="T" />
+            <Label fx:id="lblUser" styleClass="nav-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="🎨 Dashboard" styleClass="nav-btn" onAction="#onDashboard"/>
+            <Button text="📊 Chart" styleClass="nav-btn-active" disable="true"/>
+            <Button text="🚪 Logout" styleClass="nav-btn" onAction="#onLogout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="20" styleClass="page">
+            <padding>
+                <Insets top="25" right="25" bottom="25" left="25"/>
+            </padding>
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+
+                <Label text="Student Count by Year"
+                       styleClass="page-title"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="⬅ Back"
+                        onAction="#goBack"
+                        styleClass="back-btn"/>
+
+            </HBox>
+
+            <VBox spacing="12" styleClass="section-box" VBox.vgrow="ALWAYS">
+                <Label text="My Subject Students" styleClass="section-title"/>
+
+                <BarChart fx:id="barChart" categoryGap="20" legendVisible="false" animated="false" VBox.vgrow="ALWAYS">
+                    <xAxis>
+                        <CategoryAxis fx:id="xAxis" label="Year"/>
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis fx:id="yAxis" label="Student Count"/>
+                    </yAxis>
+                </BarChart>
+            </VBox>
+
+            <Label fx:id="lblStatus" styleClass="status-label"/>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane stylesheets="@answer_sheet.css"
+            xmlns:fx="http://javafx.com/fxml/1"
+            xmlns="http://javafx.com/javafx/25"
+            fx:controller="com.example.examproject.student.answerSheetController"
+            styleClass="root">
+
+    <top>
+        <fx:include source="student_nav.fxml"/>
+    </top>
+
+    <center>
+        <HBox alignment="TOP_CENTER" spacing="16" styleClass="pageRoot" >
+            <padding>
+                <Insets top="14" right="18" bottom="14" left="12"/>
+            </padding>
+
+            <VBox spacing="16" styleClass="sideHeroCard">
+                <Label fx:id="lblExamTitle"
+                       styleClass="examTitle"
+                       text="Exam Title : -"
+                       wrapText="true"/>
+
+                <Label fx:id="lblExamSubject"
+                       styleClass="examSubject"
+                       text="Subject : -"
+                       wrapText="true"/>
+
+                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="metaChip">
+                    <Label text="📘" styleClass="metaIcon"/>
+                    <Label fx:id="marksLabel"
+                           styleClass="marks"
+                           text="Total Marks: 0"/>
+                </HBox>
+
+                <HBox fx:id="timerBox"
+                      alignment="CENTER_LEFT"
+                      spacing="10"
+                      styleClass="timerChip">
+                    <Label fx:id="timerLabel"
+                           styleClass="timer"
+                           text="⏰ 00m 00s"/>
+                </HBox>
+
+            </VBox>
+
+            <VBox spacing="14" styleClass="questionArea">
+                <ScrollPane fitToWidth="true"
+                            styleClass="scrollPane"
+                            hbarPolicy="NEVER"
+                            vbarPolicy="AS_NEEDED"
+                            pannable="true"
+                            VBox.vgrow="ALWAYS"
+                            prefHeight="620">
+                    <content>
+                        <VBox alignment="TOP_CENTER" styleClass="scrollContent">
+                            <VBox fx:id="questionContainer"
+                                  spacing="18"
+                                  styleClass="mainBox"/>
+                        </VBox>
+                    </content>
+                </ScrollPane>
+
+                <HBox alignment="CENTER" spacing="8" styleClass="bottomBox">
+                    <Label fx:id="lblAllAns"
+                           styleClass="warningLabel"
+                           text=""
+                           wrapText="true"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Button fx:id="btnSubmit"
+                            onAction="#submitExam"
+                            styleClass="submitBtn"
+                            text="Submit Exam"
+                            visible="false"
+                            managed="false"/>
+
+                </HBox>
+            </VBox>
+        </HBox>
+    </center>
+
+</BorderPane>

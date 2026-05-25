@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefWidth="1200.0" prefHeight="720.0"
+            stylesheets="@student_report_detail.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.examproject.admin.studentReportDetailController">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="nav-bar">
+            <padding>
+                <Insets top="16" right="24" bottom="16" left="24"/>
+            </padding>
+
+            <Label text="Admin Dashboard" styleClass="nav-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+
+            <Button text="🎨 Dashboard" styleClass="nav-btn" onAction="#onDashboard"/>
+            <Button text="📋 Reports" styleClass="nav-btn-active" disable="true"/>
+            <Button text="🚪 Logout" styleClass="nav-btn" onAction="#onLogout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="18" styleClass="page">
+            <padding>
+                <Insets top="22" left="26" right="26" bottom="22"/>
+            </padding>
+
+            <HBox styleClass="headerCard" alignment="CENTER_LEFT" spacing="12">
+                <Label text="📄" styleClass="headerIcon"/>
+                <VBox spacing="4">
+                    <Label text="Student Report Detail" styleClass="headerTitle"/>
+                    <Label text="Student result summary and report page" styleClass="headerSubtitle"/>
+                </VBox>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Refresh" styleClass="btnSecondary" onAction="#onRefresh"/>
+            </HBox>
+
+            <HBox spacing="16">
+                <VBox spacing="10" styleClass="infoCard" HBox.hgrow="ALWAYS">
+                    <Label fx:id="lblName" text="Name: -" styleClass="infoMain"/>
+                    <Label fx:id="lblEmail" text="Email: -" styleClass="infoText"/>
+                    <Label fx:id="lblDept" text="Department: -" styleClass="infoText"/>
+                    <Label fx:id="lblYear" text="Year: -" styleClass="infoText"/>
+                </VBox>
+
+                <VBox spacing="10" styleClass="summaryCard">
+                    <Label text="Summary" styleClass="summaryTitle"/>
+                    <Label fx:id="lblTotalExams" text="Total Exams: 0" styleClass="summaryText"/>
+                    <Label fx:id="lblAveragePercent" text="Average: 0.0%" styleClass="summaryText"/>
+                    <Label fx:id="lblAverageGrade" text="Grade: -" styleClass="summaryText"/>
+                </VBox>
+            </HBox>
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Button text="⬅ Back" styleClass="btnPrimary" onAction="#onBack"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Label fx:id="lblStatus" text="" styleClass="statusLabel"/>
+                <Button text="Reset Report" onAction="#onResetReport" styleClass="btnReset"/>
+                <Button text="Generate Report" styleClass="btnPrimary" onAction="#onGenerateReport"/>
+            </HBox>
+
+            <VBox styleClass="tableCard" spacing="12" VBox.vgrow="ALWAYS">
+                <padding>
+                    <Insets top="14" left="14" right="14" bottom="14"/>
+                </padding>
+
+                <TableView fx:id="resultTable" styleClass="table" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="colNo" text="id" prefWidth="60"/>
+                        <TableColumn fx:id="colExam" text="Exam Title" prefWidth="220"/>
+                        <TableColumn fx:id="colSubject" text="Subject" prefWidth="200"/>
+                        <TableColumn fx:id="colDate" text="Date" prefWidth="120"/>
+                        <TableColumn fx:id="colMark" text="Mark" prefWidth="90"/>
+                        <TableColumn fx:id="colWrong" text="Wrong" prefWidth="90"/>
+                        <TableColumn fx:id="colFullMark" text="Full Mark" prefWidth="100"/>
+                        <TableColumn fx:id="colPercent" text="Percentage" prefWidth="110"/>
+                        <TableColumn fx:id="colGrade" text="Grade" prefWidth="120"/>
+                        <TableColumn fx:id="colRank" text="Rank" prefWidth="90"/>
+                    </columns>
+                </TableView>
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>
